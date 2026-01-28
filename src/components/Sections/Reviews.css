@@ -1,0 +1,40 @@
+.reviewsGrid{
+  display: grid;
+  gap: var(--space-4);
+}
+
+.review{
+  margin: 0;
+  border: 1px solid color-mix(in oklab, var(--border) 70%, transparent);
+  border-radius: 22px;
+  background: color-mix(in oklab, var(--surface) 92%, transparent);
+  padding: var(--space-6);
+  display: grid;
+  gap: var(--space-3);
+}
+
+.reviewIcon{
+  width: 34px;
+  height: 34px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  border: 1px solid color-mix(in oklab, var(--grad-b) 35%, var(--border));
+  background: color-mix(in oklab, var(--bg) 70%, transparent);
+}
+
+.reviewText{
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.9;
+}
+
+.reviewName{
+  color: var(--text);
+  font-weight: 700;
+}
+
+@media (min-width: 1024px){
+  .reviewsGrid{ grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+

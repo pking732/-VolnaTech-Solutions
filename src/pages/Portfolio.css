@@ -1,0 +1,41 @@
+@import './Home.css';
+
+.portfolioGrid{
+  display: grid;
+  gap: var(--space-4);
+}
+
+.portfolioMeta{
+  display: grid;
+  gap: var(--space-3);
+}
+
+.portfolioTags{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.tag{
+  padding: 8px 10px;
+  border-radius: 999px;
+  border: 1px solid color-mix(in oklab, var(--border) 70%, transparent);
+  background: color-mix(in oklab, var(--bg) 70%, transparent);
+  color: var(--muted);
+  font-weight: 650;
+  font-size: 0.92rem;
+}
+
+.portfolioResults{
+  margin: 0;
+  padding-left: 18px;
+  color: var(--muted);
+  line-height: 1.8;
+  display: grid;
+  gap: 6px;
+}
+
+@media (min-width: 768px){
+  .portfolioGrid{ grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+

@@ -1,0 +1,25 @@
+.page{
+  display: grid;
+  gap: var(--space-7);
+}
+
+.pageHeader{
+  display: grid;
+  gap: var(--space-3);
+  padding: var(--space-7) 0;
+  text-align: center;
+}
+
+.pageTitle{
+  margin: 0;
+  font-size: clamp(2rem, 4vw, 3rem);
+  letter-spacing: -0.03em;
+}
+
+.pageLead{
+  margin: 0 auto;
+  max-width: 62ch;
+  color: var(--muted);
+  line-height: 1.8;
+}
+

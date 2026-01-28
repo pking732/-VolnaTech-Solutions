@@ -1,0 +1,91 @@
+.contactForm{
+  border: 1px solid color-mix(in oklab, var(--border) 70%, transparent);
+  border-radius: 26px;
+  padding: var(--space-7);
+  background: color-mix(in oklab, var(--surface) 92%, transparent);
+  display: grid;
+  gap: var(--space-5);
+}
+
+.contactFormHead{
+  display: grid;
+  gap: var(--space-2);
+  text-align: center;
+}
+
+.contactFormTitle{
+  margin: 0;
+  font-size: clamp(1.6rem, 2.6vw, 2.1rem);
+  letter-spacing: -0.03em;
+}
+
+.contactFormLead{
+  margin: 0 auto;
+  max-width: 70ch;
+  color: var(--muted);
+  line-height: 1.9;
+}
+
+.contactGrid{
+  display: grid;
+  gap: var(--space-4);
+}
+
+.select{
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 16px;
+  border: 1px solid color-mix(in oklab, var(--border) 70%, transparent);
+  background: color-mix(in oklab, var(--surface) 92%, transparent);
+  color: var(--text);
+  outline: none;
+}
+
+.select:focus{
+  border-color: color-mix(in oklab, var(--grad-b) 45%, var(--border));
+  box-shadow: 0 0 0 5px color-mix(in oklab, var(--grad-b) 12%, transparent);
+}
+
+.formNotice{
+  border-radius: 18px;
+  padding: 14px 16px;
+  line-height: 1.8;
+}
+
+.formNoticeOk{
+  border: 1px solid color-mix(in oklab, #2ee59d 45%, var(--border));
+  background: color-mix(in oklab, #2ee59d 12%, transparent);
+}
+
+.formNoticeErr{
+  border: 1px solid color-mix(in oklab, #ff4d6d 45%, var(--border));
+  background: color-mix(in oklab, #ff4d6d 10%, transparent);
+}
+
+.formActions{
+  display: grid;
+  gap: var(--space-3);
+  justify-items: center;
+}
+
+.formHint{
+  color: var(--muted-2);
+  text-align: center;
+  line-height: 1.75;
+  max-width: 70ch;
+}
+
+@media (min-width: 768px){
+  .contactGrid{
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+  }
+}
+
+@media (min-width: 1024px){
+  .contactFormHead{ text-align: left; }
+  .contactFormLead{ margin-left: 0; }
+  .formActions{ justify-items: start; }
+  .formHint{ text-align: left; }
+}
+

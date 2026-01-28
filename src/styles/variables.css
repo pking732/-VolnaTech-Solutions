@@ -1,0 +1,28 @@
+:root{
+  --bg: #070A12;
+  --surface: #0B1020;
+  --surface-2: #0E1630;
+  --text: #EAF0FF;
+  --muted: #B6C2E6;
+  --muted-2: #8E9AC3;
+  --border: #223056;
+
+  --grad-a: #7C3AED;
+  --grad-b: #22D3EE;
+  --grad-c: #60A5FA;
+
+  --space-1: 6px;
+  --space-2: 10px;
+  --space-3: 14px;
+  --space-4: 18px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 44px;
+  --space-8: 64px;
+
+  --radius: 18px;
+
+  --bp-tablet: 768px;
+  --bp-desktop: 1024px;
+}
+

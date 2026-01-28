@@ -1,0 +1,59 @@
+.section{
+  padding: var(--space-8) 0;
+}
+
+.sectionInner{
+  display: grid;
+  gap: var(--space-6);
+}
+
+.sectionHead{
+  display: grid;
+  gap: var(--space-3);
+  text-align: center;
+}
+
+.sectionTitle{
+  margin: 0;
+  font-size: clamp(1.6rem, 2.6vw, 2.1rem);
+  letter-spacing: -0.03em;
+}
+
+.sectionLead{
+  margin: 0 auto;
+  max-width: 70ch;
+  color: var(--muted);
+  line-height: 1.85;
+}
+
+.sectionLink{
+  margin: 0 auto;
+  width: fit-content;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: var(--text);
+  border-bottom: 1px solid color-mix(in oklab, var(--grad-b) 45%, transparent);
+  padding-bottom: 4px;
+}
+
+.cardsGrid{
+  display: grid;
+  gap: var(--space-4);
+}
+
+.cardFootNote{
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--muted-2);
+}
+
+@media (min-width: 768px){
+  .cardsGrid{ grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .sectionHead{ text-align: left; }
+  .sectionLead{ margin-left: 0; }
+  .sectionLink{ margin-left: 0; }
+}
+

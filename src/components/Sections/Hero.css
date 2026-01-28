@@ -1,0 +1,155 @@
+.hero{
+  padding: var(--space-8) 0 var(--space-7);
+}
+
+.heroInner{
+  display: grid;
+  gap: var(--space-7);
+  align-items: center;
+}
+
+.heroBadge{
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  border-radius: 999px;
+  border: 1px solid color-mix(in oklab, var(--grad-b) 35%, var(--border));
+  background: color-mix(in oklab, var(--surface) 90%, transparent);
+  color: var(--text);
+  font-weight: 650;
+  justify-self: center;
+}
+
+.heroTitle{
+  margin: var(--space-4) 0 0;
+  text-align: center;
+  font-size: clamp(2.2rem, 4.4vw, 3.4rem);
+  line-height: 1.05;
+  letter-spacing: -0.04em;
+}
+
+.heroLead{
+  margin: var(--space-3) auto 0;
+  max-width: 70ch;
+  text-align: center;
+  color: var(--muted);
+  line-height: 1.9;
+}
+
+.heroActions{
+  margin-top: var(--space-5);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-3);
+}
+
+.heroStats{
+  margin-top: var(--space-6);
+  display: grid;
+  gap: var(--space-3);
+}
+
+.heroStat{
+  border: 1px solid color-mix(in oklab, var(--border) 70%, transparent);
+  background: color-mix(in oklab, var(--surface) 92%, transparent);
+  border-radius: 18px;
+  padding: var(--space-4);
+  display: grid;
+  gap: 6px;
+  text-align: center;
+}
+
+.heroStatNum{
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  font-size: 1.3rem;
+}
+
+.heroStatText{
+  color: var(--muted-2);
+  line-height: 1.7;
+}
+
+.heroRight{
+  display: grid;
+  place-items: center;
+}
+
+.heroPanel{
+  width: min(520px, 100%);
+  border-radius: 26px;
+  border: 1px solid color-mix(in oklab, var(--border) 70%, transparent);
+  background: linear-gradient(180deg, color-mix(in oklab, var(--surface-2) 90%, transparent), var(--surface));
+  overflow: hidden;
+  box-shadow: 0 30px 90px color-mix(in oklab, black 60%, transparent);
+}
+
+.heroPanelTop{
+  display: flex;
+  gap: 10px;
+  padding: 14px 16px;
+  border-bottom: 1px solid color-mix(in oklab, var(--border) 65%, transparent);
+}
+
+.heroPanelDot{
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+}
+
+.heroPanelDotA{ background: #ff5a7a; }
+.heroPanelDotB{ background: #f7c948; }
+.heroPanelDotC{ background: #2ee59d; }
+
+.heroPanelBody{
+  padding: var(--space-6);
+  display: grid;
+  gap: var(--space-4);
+}
+
+.heroLine{
+  height: 10px;
+  border-radius: 999px;
+  background: color-mix(in oklab, var(--border) 60%, transparent);
+}
+
+.heroLineStrong{
+  height: 14px;
+  background: linear-gradient(90deg, var(--grad-a), var(--grad-b), var(--grad-c));
+}
+
+.heroGrid{
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-3);
+}
+
+.heroChip{
+  padding: 12px 14px;
+  border-radius: 16px;
+  border: 1px solid color-mix(in oklab, var(--border) 70%, transparent);
+  background: color-mix(in oklab, var(--bg) 65%, transparent);
+  text-align: center;
+  font-weight: 650;
+}
+
+@media (min-width: 768px){
+  .heroStats{
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px){
+  .heroInner{
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: var(--space-8);
+  }
+  .heroBadge{ justify-self: start; }
+  .heroTitle{ text-align: left; }
+  .heroLead{ text-align: left; margin-left: 0; }
+  .heroActions{ justify-content: flex-start; }
+  .heroStat{ text-align: left; }
+}
+

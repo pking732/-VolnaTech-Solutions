@@ -1,0 +1,16 @@
+.advGrid{
+  display: grid;
+  gap: var(--space-4);
+}
+
+.advFoot{
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--muted-2);
+}
+
+@media (min-width: 768px){
+  .advGrid{ grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+

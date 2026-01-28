@@ -1,0 +1,30 @@
+@import './Home.css';
+
+.servicesGrid{
+  display: grid;
+  gap: var(--space-4);
+}
+
+.servicesMeta{
+  display: grid;
+  gap: var(--space-3);
+}
+
+.servicesPrice{
+  font-weight: 650;
+  color: var(--text);
+}
+
+.servicesFeatures{
+  margin: 0;
+  padding-left: 18px;
+  color: var(--muted);
+  line-height: 1.8;
+  display: grid;
+  gap: 6px;
+}
+
+@media (min-width: 768px){
+  .servicesGrid{ grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+

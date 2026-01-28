@@ -1,0 +1,11 @@
+.layoutPage{
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.layoutMain{
+  flex: 1;
+  padding: var(--space-7) 0;
+}
+

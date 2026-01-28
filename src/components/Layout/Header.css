@@ -1,0 +1,110 @@
+.header{
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  border-bottom: 1px solid color-mix(in oklab, var(--border) 70%, transparent);
+  background: color-mix(in oklab, var(--bg) 86%, transparent);
+  backdrop-filter: blur(14px);
+}
+
+.headerInner{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding: var(--space-4) 0;
+}
+
+.brand{
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+  text-decoration: none;
+}
+
+.brandMark{
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, var(--grad-a), var(--grad-b), var(--grad-c));
+  box-shadow: 0 0 0 6px color-mix(in oklab, var(--grad-b) 12%, transparent);
+}
+
+.brandText{
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--text);
+}
+
+.navDesktop{
+  display: none;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.navLink{
+  padding: 10px 12px;
+  border-radius: 12px;
+  color: var(--muted);
+  text-decoration: none;
+  transition: background 160ms ease, color 160ms ease;
+}
+
+.navLink:hover{
+  color: var(--text);
+  background: color-mix(in oklab, var(--surface) 80%, transparent);
+}
+
+.navLinkActive{
+  color: var(--text);
+  background: color-mix(in oklab, var(--surface) 92%, transparent);
+}
+
+.navToggle{
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  background: color-mix(in oklab, var(--surface) 92%, transparent);
+  color: var(--text);
+}
+
+.navMobile{
+  display: none;
+  border-top: 1px solid color-mix(in oklab, var(--border) 70%, transparent);
+  background: color-mix(in oklab, var(--bg) 92%, transparent);
+}
+
+.navMobileOpen{
+  display: block;
+}
+
+.navMobileInner{
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--space-4) 0 var(--space-5);
+}
+
+.navMobileLink{
+  padding: 14px 14px;
+  border-radius: 14px;
+  text-decoration: none;
+  color: var(--muted);
+  border: 1px solid color-mix(in oklab, var(--border) 65%, transparent);
+  background: color-mix(in oklab, var(--surface) 92%, transparent);
+}
+
+.navMobileLinkActive{
+  color: var(--text);
+  border-color: color-mix(in oklab, var(--grad-b) 45%, var(--border));
+}
+
+@media (min-width: 1024px){
+  .navDesktop{ display: flex; }
+  .navToggle{ display: none; }
+  .navMobile{ display: none !important; }
+}
+

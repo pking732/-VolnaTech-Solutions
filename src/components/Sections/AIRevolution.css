@@ -1,0 +1,102 @@
+.ai{
+  padding: var(--space-8) 0;
+}
+
+.aiInner{
+  border: 1px solid color-mix(in oklab, var(--border) 70%, transparent);
+  border-radius: 26px;
+  padding: var(--space-7);
+  background:
+    radial-gradient(900px 300px at 10% 0%, color-mix(in oklab, var(--grad-a) 20%, transparent), transparent 65%),
+    radial-gradient(900px 300px at 90% 0%, color-mix(in oklab, var(--grad-b) 18%, transparent), transparent 65%),
+    color-mix(in oklab, var(--surface) 92%, transparent);
+  display: grid;
+  gap: var(--space-6);
+}
+
+.aiHead{
+  text-align: center;
+  display: grid;
+  gap: var(--space-3);
+}
+
+.aiBadge{
+  justify-self: center;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  border-radius: 999px;
+  border: 1px solid color-mix(in oklab, var(--grad-a) 35%, var(--border));
+  background: color-mix(in oklab, var(--bg) 70%, transparent);
+  font-weight: 650;
+}
+
+.aiTitle{
+  margin: 0;
+  font-size: clamp(1.7rem, 3.2vw, 2.3rem);
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+}
+
+.aiLead{
+  margin: 0 auto;
+  max-width: 72ch;
+  color: var(--muted);
+  line-height: 1.9;
+}
+
+.aiActions{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-3);
+  margin-top: var(--space-3);
+}
+
+.aiGrid{
+  display: grid;
+  gap: var(--space-4);
+}
+
+.aiCard{
+  border: 1px solid color-mix(in oklab, var(--border) 65%, transparent);
+  border-radius: 22px;
+  background: color-mix(in oklab, var(--bg) 65%, transparent);
+  padding: var(--space-6);
+  display: grid;
+  gap: var(--space-2);
+}
+
+.aiIcon{
+  width: 34px;
+  height: 34px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  border: 1px solid color-mix(in oklab, var(--grad-b) 35%, var(--border));
+  background: color-mix(in oklab, var(--surface) 90%, transparent);
+}
+
+.aiCardTitle{
+  font-weight: 750;
+  letter-spacing: -0.02em;
+}
+
+.aiCardText{
+  color: var(--muted);
+  line-height: 1.85;
+}
+
+@media (min-width: 1024px){
+  .aiInner{
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: start;
+    gap: var(--space-7);
+  }
+  .aiHead{ text-align: left; }
+  .aiBadge{ justify-self: start; }
+  .aiLead{ margin-left: 0; }
+  .aiActions{ justify-content: flex-start; }
+}
+

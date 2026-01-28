@@ -1,0 +1,68 @@
+@import './Home.css';
+
+.contactsGrid{
+  display: grid;
+  gap: var(--space-4);
+  margin-bottom: var(--space-6);
+}
+
+.contactLink{
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.contactLink:hover{
+  color: color-mix(in oklab, var(--grad-b) 70%, white);
+}
+
+.contactMeta{
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--muted);
+}
+
+.offer{
+  border: 1px solid color-mix(in oklab, var(--border) 70%, transparent);
+  border-radius: 22px;
+  padding: var(--space-7);
+  background:
+    radial-gradient(800px 240px at 10% 0%, color-mix(in oklab, var(--grad-b) 22%, transparent), transparent 65%),
+    radial-gradient(700px 240px at 90% 0%, color-mix(in oklab, var(--grad-c) 18%, transparent), transparent 65%),
+    color-mix(in oklab, var(--surface) 92%, transparent);
+  display: grid;
+  gap: var(--space-3);
+  text-align: center;
+}
+
+.offerBadge{
+  display: inline-flex;
+  justify-self: center;
+  padding: 8px 12px;
+  border-radius: 999px;
+  border: 1px solid color-mix(in oklab, var(--grad-b) 40%, var(--border));
+  background: color-mix(in oklab, var(--bg) 80%, transparent);
+  color: var(--text);
+  font-weight: 650;
+}
+
+.offerTitle{
+  margin: 0;
+  font-size: clamp(1.4rem, 2.8vw, 2rem);
+  letter-spacing: -0.02em;
+}
+
+.offerText{
+  margin: 0 auto;
+  max-width: 70ch;
+  color: var(--muted);
+  line-height: 1.85;
+}
+
+@media (min-width: 768px){
+  .contactsGrid{ grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
